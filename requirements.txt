@@ -1,0 +1,5 @@
+requests==2.31.0
+feedparser==6.0.11
+reportlab==4.2.5
+python-dotenv==1.0.1
+win10toast==0.9

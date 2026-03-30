@@ -1,0 +1,14 @@
+# API keys — NEVER commit this
+.env
+
+# Python virtual environment
+venv/
+
+# Generated files — no need to track daily PDFs or logs
+briefs/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
